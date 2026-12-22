@@ -5,242 +5,245 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>James Symons-Hicks - Research</title>
     <link rel="stylesheet" href="../styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 <body>
-    <header>
-        <h1>James Symons-Hicks</h1>
-        <nav>
-            <a href="../index.html">Home</a>
-            <a href="research.html" class="active">Research</a>
-            <a href="../Files/JamesSymonsHicks_UpdatedCV.pdf">CV</a>
-        </nav>
-    </header>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+        <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></symbol>
+        <symbol id="i-slides" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+        <symbol id="i-press" viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M8 9h5M8 12h5M8 15h3"/></symbol>
+        <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></symbol>
+        <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    </svg>
 
-    <div class="page-hero">
-        <div class="page-title">Research</div>
+    <div class="band">
+        <div class="band-rings" aria-hidden="true">
+            <div class="band-rings-row">
+                <div class="band-rings-anchor">
+                    <svg width="1200" height="600" viewBox="0 0 1200 600" fill="none">
+                        <circle cx="600" cy="600" r="64" stroke="#4F93C4" stroke-opacity="0.6" stroke-width="1"/>
+                        <circle cx="600" cy="600" r="118" stroke="#4F93C4" stroke-opacity="0.55" stroke-width="1"/>
+                        <circle cx="600" cy="600" r="172" stroke="#4F93C4" stroke-opacity="0.5" stroke-width="1"/>
+                        <circle cx="600" cy="600" r="226" stroke="#9FC6E7" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+                        <circle cx="600" cy="600" r="292" stroke="#4F93C4" stroke-opacity="0.42" stroke-width="1"/>
+                        <circle cx="600" cy="600" r="370" stroke="#4F93C4" stroke-opacity="0.32" stroke-width="1"/>
+                        <circle cx="600" cy="600" r="460" stroke="#4F93C4" stroke-opacity="0.24" stroke-width="1"/>
+                        <circle cx="600" cy="600" r="562" stroke="#4F93C4" stroke-opacity="0.17" stroke-width="1"/>
+                        <circle cx="713" cy="404" r="5" fill="#E07A57"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <div class="wrap">
+            <header class="site-head">
+                <a class="brand" href="../index.html">James Symons-Hicks</a>
+                <nav class="site-nav" aria-label="Main">
+                    <a href="../index.html">Home</a>
+                    <a href="research.html" aria-current="page">Research</a>
+                    <a href="../Files/JamesSymonsHicks_UpdatedCV.pdf">CV</a>
+                </nav>
+            </header>
+
+            <div class="page-hero">
+                <h1 class="page-title">Research</h1>
+                <div class="filter" role="group" aria-label="Filter research">
+                    <button type="button" data-show="all" aria-pressed="true">All</button>
+                    <button type="button" data-show="papers" aria-pressed="false">Papers</button>
+                    <button type="button" data-show="ra" aria-pressed="false">Research Assistance</button>
+                </div>
+            </div>
+        </div>
     </div>
 
-    <div class="filter-bar">
-        <button class="filter-btn active" data-show="all">All</button>
-        <button class="filter-btn" data-show="papers">Papers</button>
-        <button class="filter-btn" data-show="ra">Research Assistance</button>
-    </div>
+    <main class="wrap">
+        <div data-group="papers">
+            <div class="section-head">
+                <h2>Publications</h2>
+            </div>
 
-    <div class="timeline">
-
-        <!-- ==================== PUBLICATIONS ==================== -->
-        <div class="sec-divider" data-group="papers">
-            <span class="sec-label">Publications</span>
-            <span class="sec-line"></span>
-        </div>
-
-        <div class="paper-row" data-group="papers">
-            <div class="paper-year">2023</div>
-            <div class="paper-body">
-                <div class="paper-name">The Influence of Market Dynamics on Retail Investor Attention</div>
-                <div class="paper-info"><em>UCL Journal of Economics</em>, 2023, 2(1), 36–64</div>
-                <div class="paper-badges">
-                    <a class="pill" href="https://student-journals.ucl.ac.uk/UJE/article/1611/galley/1447/view/"><i class="fas fa-file-pdf"></i> Published</a>
-                    <a class="pill" href="../Files/SymonsHicks_Retail_Investors_Dynamics_Attention_Revision.pdf"><i class="fas fa-file-pdf"></i> Submitted</a>
-                    <a class="pill" href="https://github.com/James-SymonsHicks/Market-Dynamics-Attention"><i class="fas fa-code"></i> Code</a>
-                    <button class="abstract-btn" onclick="toggleAbstract(this)">
-                        <span class="arrow">&#9654;</span> Abstract
-                    </button>
-                </div>
-                <div class="abstract" style="display:none;">
-                    Retail investors have become increasingly active in global markets over the past several years. However, the factors that drive retail investors to focus on particular stocks are unclear. Using a sample of UK FTSE 100 stocks, this paper analyses whether stock volatility, liquidity, returns, and trading volume have the power to attract the attention of UK retail investors, measured using the Google Search Volume Index. Overall, this paper finds positive relationships between three of the dynamics (volatility, returns, and daily trading volume) and increased retail investor attention. Greater stock illiquidity also coincides with an increase in the Google Search Volume Index, although this may be due to liquidity-impacting events. When conditioning on stocks by quartiles of market capitalisation, I find that the effects of returns and trading volume are greater in magnitude for the top 25% of stocks.
+            <div class="year-group">
+                <div class="year">2023</div>
+                <div class="year-list">
+                    <article class="paper">
+                        <h3>The Influence of Market Dynamics on Retail Investor Attention</h3>
+                        <p class="paper-meta"><em>UCL Journal of Economics</em>, 2023, 2(1), 36&ndash;64</p>
+                        <figure class="fig">
+                            <div class="fig-box"><img src="../Images/Fig_Retail_AppUsers.png" alt="Line chart of monthly active users on major UK e-trading apps, 2017 to 2021, rising sharply in 2021" width="1200" height="848" loading="lazy"></div>
+                            <figcaption>Figure 1. Number of monthly active users on the major e-trading apps (Statista, 2022).</figcaption>
+                        </figure>
+                        <div class="actions">
+                            <button type="button" class="abstract-btn" aria-expanded="false" aria-controls="abs-retail">Abstract <svg class="icon" aria-hidden="true"><use href="#i-chev"/></svg></button>
+                            <a class="pill" href="https://student-journals.ucl.ac.uk/UJE/article/1611/galley/1447/view/"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Published</a>
+                            <a class="pill" href="../Files/SymonsHicks_Retail_Investors_Dynamics_Attention_Revision.pdf"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Submitted</a>
+                            <a class="pill" href="https://github.com/James-SymonsHicks/Market-Dynamics-Attention"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Code</a>
+                        </div>
+                        <p class="abstract" id="abs-retail" hidden>Retail investors have become increasingly active in global markets over the past several years. However, the factors that drive retail investors to focus on particular stocks are unclear. Using a sample of UK FTSE 100 stocks, this paper analyses whether stock volatility, liquidity, returns, and trading volume have the power to attract the attention of UK retail investors, measured using the Google Search Volume Index. Overall, this paper finds positive relationships between three of the dynamics (volatility, returns, and daily trading volume) and increased retail investor attention. Greater stock illiquidity also coincides with an increase in the Google Search Volume Index, although this may be due to liquidity-impacting events. When conditioning on stocks by quartiles of market capitalisation, I find that the effects of returns and trading volume are greater in magnitude for the top 25% of stocks.</p>
+                    </article>
                 </div>
             </div>
-        </div>
 
-        <!-- ==================== WORKING PAPERS ==================== -->
-        <div class="sec-divider" data-group="papers">
-            <span class="sec-label">Working Papers</span>
-            <span class="sec-line"></span>
-        </div>
-
-        <div class="paper-row" data-group="papers">
-            <div class="paper-year">2026</div>
-            <div class="paper-body">
-                <div class="paper-name">Q-Learning and Algorithmic Market Making: Loss-free, Collusive, or Competitive Prices?</div>
-                <div class="paper-info">
-                    with <a href="https://sites.google.com/view/antonio-guarino">Antonio Guarino</a> and <a href="https://philippe-jehiel.enpc.fr/">Philippe Jehiel</a>
-                    <br>Working Paper, October 2026
-                    <br><em>Revise and resubmit, Review of Financial Studies</em>
-                </div>
-                <div class="paper-badges">
-                    <a class="pill" href="../Files/Guarino_Jehiel_SymonsHicks_AlgorithmicMarketMaking_2026_October.pdf"><i class="fas fa-file-pdf"></i> Paper</a>
-                    <a class="pill media-pill" href="https://ucleconbrief.co.uk/2026/03/26/ai-wont-necessarily-make-financial-markets-less-competitive/" target="_blank" rel="noopener noreferrer"><i class="fas fa-newspaper"></i> UCL Econ Brief</a>
-                    <button class="abstract-btn" onclick="toggleAbstract(this)">
-                        <span class="arrow">&#9654;</span> Abstract
-                    </button>
-                </div>
-                <div class="abstract" style="display:none;">
-                    We study whether algorithmic market makers using Q-learning choose competitive or supra-competitive prices in a quote-driven asset market. We show, analytically and through simulations, that the outcome depends on the algorithm's design. Basic Q-learning leads to supra-competitive prices that differ from collusive (monopoly) prices and arise because algorithms tend to abandon loss-generating actions. Q-learning with counterfactual updating produces competitive prices. Crucially, when market makers choose between these algorithms, adoption of counterfactual updating is always an equilibrium and often the unique one, thus leading to competitive pricing.
-                </div>
+            <div class="section-head">
+                <h2>Working Papers</h2>
             </div>
-        </div>
 
-        <div class="paper-row paper-cont" data-group="papers">
-            <div class="paper-year"></div>
-            <div class="paper-body">
-                <div class="paper-name">This Time It's Different: The Role of Women's Employment in Recessions</div>
-                <div class="paper-info">
-                    with <a href="https://sites.google.com/view/titan-alon">Titan Alon</a>, <a href="https://mdoepke.github.io/">Matthias Doepke</a>, <a href="https://sites.google.com/view/janeolmsteadrumsey/">Jane Olmstead-Rumsey</a> and <a href="https://tertilt.vwl.uni-mannheim.de/">Mich&egrave;le Tertilt</a>
-                    <br>Working Paper, July 2026
-                </div>
-                <div class="paper-badges">
-                    <a class="pill" href="../Files/ADOST_ThisTimeItsDifferent.pdf"><i class="fas fa-file-pdf"></i> Paper</a>
-                    <button class="abstract-btn" onclick="toggleAbstract(this)">
-                        <span class="arrow">&#9654;</span> Abstract
-                    </button>
-                </div>
-                <div class="abstract" style="display:none;">
-                    How does joint household decision-making shape the transmission of macroeconomic shocks that affect women and men differently? We develop a model with single and married households, joint labor-supply decisions, and childcare that interacts with remote work. Recessions concentrated among women are deeper and more persistent, reflecting weaker within-family insurance and slower re-entry after job loss. Yet the recovery from the pandemic recession, which hit working women hardest, was surprisingly rapid. Expanded remote work and shifting caregiving norms raise female labor supply and men's childcare, speeding the recovery. These changes narrow the gender earnings gap but leave future recessions largely unchanged.
-                </div>
-            </div>
-        </div>
+            <div class="year-group">
+                <div class="year">2026</div>
+                <div class="year-list">
+                    <article class="paper">
+                        <h3>Q-Learning and Algorithmic Market Making: Loss-free, Collusive, or Competitive Prices?</h3>
+                        <p class="paper-meta">with <a href="https://sites.google.com/view/antonio-guarino">Antonio Guarino</a> and <a href="https://philippe-jehiel.enpc.fr/">Philippe Jehiel</a><br>Working Paper, October 2026<br><em>Revise and resubmit, Review of Financial Studies</em></p>
+                        <figure class="fig">
+                            <div class="fig-box fig-pair">
+                                <div><p>Baseline</p><img src="../Images/Fig_AMM_Baseline.png" alt="Mean ask and bid quotes over 500,000 days under baseline Q-learning, settling outside the competitive prices" width="1200" height="902" loading="lazy"></div>
+                                <div><p>Counterfactual updating</p><img src="../Images/Fig_AMM_Counterfactual.png" alt="Mean ask and bid quotes over 500,000 days under counterfactual updating, settling on the competitive prices" width="1200" height="902" loading="lazy"></div>
+                            </div>
+                            <figcaption>Figures 1a and 3a. Mean market quotes over days; dashed lines mark the competitive ask and bid.</figcaption>
+                        </figure>
+                        <div class="actions">
+                            <button type="button" class="abstract-btn" aria-expanded="false" aria-controls="abs-amm">Abstract <svg class="icon" aria-hidden="true"><use href="#i-chev"/></svg></button>
+                            <a class="pill" href="../Files/Guarino_Jehiel_SymonsHicks_AlgorithmicMarketMaking_2026_October.pdf"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Paper</a>
+                            <a class="pill press" href="https://ucleconbrief.co.uk/2026/03/26/ai-wont-necessarily-make-financial-markets-less-competitive/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-press"/></svg>UCL Econ Brief</a>
+                        </div>
+                        <p class="abstract" id="abs-amm" hidden>We study whether algorithmic market makers using Q-learning choose competitive or supra-competitive prices in a quote-driven asset market. We show, analytically and through simulations, that the outcome depends on the algorithm's design. Basic Q-learning leads to supra-competitive prices that differ from collusive (monopoly) prices and arise because algorithms tend to abandon loss-generating actions. Q-learning with counterfactual updating produces competitive prices. Crucially, when market makers choose between these algorithms, adoption of counterfactual updating is always an equilibrium and often the unique one, thus leading to competitive pricing.</p>
+                    </article>
 
-        <div class="paper-row paper-cont" data-group="papers">
-            <div class="paper-year"></div>
-            <div class="paper-body">
-                <div class="paper-name">From Learning to Earning: Financial Literacy and Wealth Accumulation in the UK</div>
-                <div class="paper-info">Working Paper, January 2026</div>
-                <div class="paper-badges">
-                    <a class="pill" href="../Files/SymonsHicks_FinancialLiteracy_LearningByDoing.pdf"><i class="fas fa-file-pdf"></i> Paper</a>
-                    <a class="pill" href="../Files/SymonsHicks_FinancialLiteracy_LearningByDoing_Abridged.pdf"><i class="fas fa-file-pdf"></i> Abridged</a>
-                    <a class="pill" href="../Files/SymonsHicks_FinancialLiteracy_LearningByDoing_Slides.pdf"><i class="fas fa-tv"></i> Slides</a>
-                    <a class="pill media-pill" href="https://www.thetimes.com/money/saving-investing/article/the-real-reason-we-cant-shake-our-addiction-to-pitiful-savings-rates-btvjhp7cv?utm_medium=Social&utm_source=LinkedIn#Echobox=1770798596" target="_blank" rel="noopener noreferrer"><i class="fas fa-newspaper"></i> The Times</a>
-                    <button class="abstract-btn" onclick="toggleAbstract(this)">
-                        <span class="arrow">&#9654;</span> Abstract
-                    </button>
-                </div>
-                <div class="abstract" style="display:none;">
-                    Only 22% of UK households hold stocks. Even among those with substantial savings, many keep the majority of their wealth in low-yield cash accounts. This paper argues that financial-literacy frictions, not only monetary participation costs, are central to understanding who participates in equity markets and how they allocate wealth. Using the FCA Financial Lives Survey, we show that, conditional on wealth, stock-market participation is strongly increasing in financial literacy, while the share of the portfolio held in cash falls with literacy. We also document that large, early-life literacy differences across gender and education narrow with the amount invested in non-cash assets, consistent with learning-by-doing. We develop a calibrated life-cycle model in which literacy is a non-monetary participation friction that accumulates endogenously through stock-market experience. The model reproduces the imperfect wealth–participation correlation observed in the data, with some high-literacy, low-wealth households entering and some high-wealth, low-literacy households remaining out. Counterfactual policy exercises show that early-life literacy interventions and stock (rather than cash) transfers can raise long-term participation, literacy, and retirement consumption, enhancing resilience to income shocks while increasing exposure to financial shocks.
+                    <article class="paper">
+                        <h3>This Time It's Different: The Role of Women's Employment in Recessions</h3>
+                        <p class="paper-meta">with <a href="https://sites.google.com/view/titan-alon">Titan Alon</a>, <a href="https://mdoepke.github.io/">Matthias Doepke</a>, <a href="https://sites.google.com/view/janeolmsteadrumsey/">Jane Olmstead-Rumsey</a> and <a href="https://tertilt.vwl.uni-mannheim.de/">Mich&egrave;le Tertilt</a><br>Working Paper, December 2026</p>
+                        <figure class="fig">
+                            <div class="fig-box"><img src="../Images/Fig_ADOST_Recessions.png" alt="Bar chart of women's minus men's rise in unemployment in each US recession; 2020 is the only large positive bar" width="1050" height="546" loading="lazy"></div>
+                            <figcaption>Figure 1. Difference between rise in women's and men's unemployment, US recessions from 1948 to 2020.</figcaption>
+                        </figure>
+                        <div class="actions">
+                            <button type="button" class="abstract-btn" aria-expanded="false" aria-controls="abs-adost">Abstract <svg class="icon" aria-hidden="true"><use href="#i-chev"/></svg></button>
+                            <a class="pill" href="../Files/ADOST_ThisTimeItsDifferent.pdf"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Paper</a>
+                        </div>
+                        <p class="abstract" id="abs-adost" hidden>How does joint household decision-making shape the transmission of macroeconomic shocks that affect women and men differently? We develop a model with single and married households, joint labor-supply decisions, and childcare that interacts with remote work. Recessions concentrated among women are deeper and more persistent, reflecting weaker within-family insurance and slower re-entry after job loss. Yet the recovery from the pandemic recession, which hit working women hardest, was surprisingly rapid. Expanded remote work and shifting caregiving norms raise female labor supply and men's childcare, speeding the recovery. These changes narrow the gender earnings gap but leave future recessions largely unchanged.</p>
+                    </article>
+
+                    <article class="paper">
+                        <h3>From Learning to Earning: Financial Literacy and Wealth Accumulation in the UK</h3>
+                        <p class="paper-meta">Working Paper, January 2026</p>
+                        <figure class="fig">
+                            <div class="fig-box"><img src="../Images/Fig_FinLit_Participation.png" alt="Bar chart of stock participation by investable assets and financial literacy score; participation rises with literacy in every asset group" width="1200" height="732" loading="lazy"></div>
+                            <figcaption>Figure 2. Stock participation by investable assets and financial literacy score.</figcaption>
+                        </figure>
+                        <div class="actions">
+                            <button type="button" class="abstract-btn" aria-expanded="false" aria-controls="abs-finlit">Abstract <svg class="icon" aria-hidden="true"><use href="#i-chev"/></svg></button>
+                            <a class="pill" href="../Files/SymonsHicks_FinancialLiteracy_LearningByDoing.pdf"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Paper</a>
+                            <a class="pill" href="../Files/SymonsHicks_FinancialLiteracy_LearningByDoing_Abridged.pdf"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Abridged</a>
+                            <a class="pill" href="../Files/SymonsHicks_FinancialLiteracy_LearningByDoing_Slides.pdf"><svg class="icon" aria-hidden="true"><use href="#i-slides"/></svg>Slides</a>
+                            <a class="pill press" href="https://www.thetimes.com/money/saving-investing/article/the-real-reason-we-cant-shake-our-addiction-to-pitiful-savings-rates-btvjhp7cv?utm_medium=Social&amp;utm_source=LinkedIn#Echobox=1770798596" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-press"/></svg>The Times</a>
+                        </div>
+                        <p class="abstract" id="abs-finlit" hidden>Only 22% of UK households hold stocks. Even among those with substantial savings, many keep the majority of their wealth in low-yield cash accounts. This paper argues that financial-literacy frictions, not only monetary participation costs, are central to understanding who participates in equity markets and how they allocate wealth. Using the FCA Financial Lives Survey, we show that, conditional on wealth, stock-market participation is strongly increasing in financial literacy, while the share of the portfolio held in cash falls with literacy. We also document that large, early-life literacy differences across gender and education narrow with the amount invested in non-cash assets, consistent with learning-by-doing. We develop a calibrated life-cycle model in which literacy is a non-monetary participation friction that accumulates endogenously through stock-market experience. The model reproduces the imperfect wealth&ndash;participation correlation observed in the data, with some high-literacy, low-wealth households entering and some high-wealth, low-literacy households remaining out. Counterfactual policy exercises show that early-life literacy interventions and stock (rather than cash) transfers can raise long-term participation, literacy, and retirement consumption, enhancing resilience to income shocks while increasing exposure to financial shocks.</p>
+                    </article>
                 </div>
             </div>
+
+            <!-- <div class="section-head">
+                <h2>Works In Progress</h2>
+            </div>
+            <article class="paper">
+                <h3>Pension Reform and the Distribution of Demand: Consumption, Saving, and Capital Allocation under DB and DC Systems</h3>
+                <p class="paper-meta">with <a href="https://sites.google.com/view/nicholas-tokay/home">Nicholas Tokay</a></p>
+            </article> -->
         </div>
 
-        <!-- ==================== WORKS IN PROGRESS ==================== -->
-        <!-- <div class="sec-divider" data-group="papers">
-            <span class="sec-label">Works In Progress</span>
-            <span class="sec-line"></span>
-        </div>
+        <div data-group="ra">
+            <div class="section-head">
+                <h2>Research Assistance</h2>
+            </div>
+            <p class="section-note">Ordered starting with most recent.</p>
 
-        <div class="paper-row" data-group="papers">
-            <div class="paper-year" style="color: var(--rule);">&mdash;</div>
-            <div class="paper-body">
-                <div class="paper-name">Pension Reform and the Distribution of Demand: Consumption, Saving, and Capital Allocation under DB and DC Systems</div>
-                <div class="paper-info">with <a href="https://sites.google.com/view/nicholas-tokay/home">Nicholas Tokay</a></div>
-            </div>
-        </div> -->
+            <div class="ra-grid">
+                <article class="ra-card">
+                    <div class="ra-head">
+                        <span class="ra-init" aria-hidden="true">MD</span>
+                        <h3><a href="https://mdoepke.github.io/index.html">Matthias Doepke</a></h3>
+                    </div>
+                    <div class="ra-item">
+                        <p>Agostinelli, F., <b>Doepke, M.</b>, Sorrenti, G. and Zilibotti, F., 2025. A Stairway to Success: How Parenting Shapes Culture and Social Stratification (No. w33963). National Bureau of Economic Research.</p>
+                        <a class="pill" href="https://www.nber.org/papers/w33963"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Paper</a>
+                    </div>
+                    <p class="ra-note">Other work-in-progress projects related to family macroeconomics.</p>
+                </article>
 
-        <!-- ==================== RESEARCH ASSISTANCE ==================== -->
-        <div class="sec-divider" data-group="ra">
-            <span class="sec-label">Research Assistance</span>
-            <span class="sec-line"></span>
-        </div>
+                <article class="ra-card">
+                    <div class="ra-head">
+                        <span class="ra-init" aria-hidden="true">EI</span>
+                        <h3><a href="https://www.ilzetzki.com/">Ethan Ilzetzki</a></h3>
+                    </div>
+                    <div class="ra-item">
+                        <p><b>Ilzetzki, E.</b> and Reichardt, H., 2026. GI Jobs: The Macroeconomic Effects of Defense Employment.</p>
+                        <a class="pill" href="https://www.dropbox.com/scl/fi/17538jddm60qk6ztxzicx/GI_Jobs.pdf?rlkey=r3pbqu0seexdn8bx6ekvqvgbo&amp;dl=0"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Paper</a>
+                    </div>
+                    <div class="ra-item">
+                        <p><b>Ilzetzki, E.</b>, 2025. Guns and growth: The economic consequences of defense buildups (No. 2). Kiel Report.</p>
+                        <a class="pill" href="https://www.econstor.eu/handle/10419/311212"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Paper</a>
+                    </div>
+                    <div class="ra-item">
+                        <p><b>Ilzetzki, E.</b> and Simonelli, S., 2025. Measuring productivity dispersion: Lessons from counting one-hundred million ballots.</p>
+                        <a class="pill" href="https://www.ilzetzki.com/_files/ugd/b3763a_7eed56dc646043d0967e7806a1205456.pdf"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Paper</a>
+                    </div>
+                    <p class="ra-note">Other work-in-progress projects related to fiscal policy, productivity, and growth.</p>
+                </article>
 
-        <p class="ra-sub-note" data-group="ra">Ordered starting with most recent.</p>
+                <article class="ra-card">
+                    <div class="ra-head">
+                        <span class="ra-init" aria-hidden="true">AG</span>
+                        <h3><a href="https://sites.google.com/view/antonio-guarino">Antonio Guarino</a></h3>
+                    </div>
+                    <div class="ra-item">
+                        <p>Angrisani, M., Cipriani, M., <b>Guarino, A.</b>, Kendall, R. and Ortiz de Zarate Pina, J., 2026. Risk Preferences at the Time of COVID-19: An Experiment with Professional Traders and Students. <em>Journal of Behavioral and Experimental Finance</em>.</p>
+                        <a class="pill" href="https://doi.org/10.1016/j.jbef.2026.101185"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Paper</a>
+                    </div>
+                    <div class="ra-item">
+                        <p>Cavatorta, E., <b>Guarino, A.</b> and Huck, S., 2024. Social Learning with Partial and Aggregate Information: Experimental Evidence. <em>Games and Economic Behavior</em>.</p>
+                        <a class="pill" href="https://www.sciencedirect.com/science/article/pii/S0899825624000733?casa_token=67j0BgvBm5QAAAAA:4whvR2aUIzMyifbqV5scJRB1jMpEmCqle5pPiedrKfAZuRNnW0nTY3lErevTxVMqIkH2X0G_KQ"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Paper</a>
+                    </div>
+                    <div class="ra-item">
+                        <p>Angrisani, M., Cipriani, M., <b>Guarino, A.</b>, Kendall, R. and Zarate-Pina, J., 2024. Non-Cognitive Skills at the Time of COVID-19: An Experiment with Professional Traders and Students. <em>The Quarterly Journal of Finance</em>.</p>
+                        <a class="pill" href="https://www.worldscientific.com/doi/abs/10.1142/S2010139224400032"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Paper</a>
+                    </div>
+                    <div class="ra-item">
+                        <p>Angrisani, M., Cipriani, M. and <b>Guarino, A.</b>, 2022. Strategic Sophistication and Trading Profits: An Experiment with Professional Traders and Students. FRB of New York Staff Report, 1044.</p>
+                        <a class="pill" href="https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1044.pdf"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Paper</a>
+                    </div>
+                    <p class="ra-note">Other work-in-progress projects related to strategic sophistication, trading, and experimental economics.</p>
+                </article>
+            </div>
+        </div>
+    </main>
 
-        <div class="ra-prof" data-group="ra">
-            <div class="ra-init">MD</div>
-            <div class="ra-name"><a href="https://mdoepke.github.io/index.html">Matthias Doepke</a></div>
+    <footer class="site-foot">
+        <div class="wrap">
+            <span>&copy; 2026 James Symons-Hicks. All Rights Reserved.</span>
+            <a href="https://jstrieb.github.io/link-lock/#eyJ2IjoiMC4wLjEiLCJlIjoiL0FFWXdBWFQ4Q2xDRjRBaXJaWElXSnk3RlRCaEtNcGxJRWY0cncycWp0YmdPQk04M3JXeExWVTZJc3p0cmFMRVMydzRWblNzVHlPNmIyOGV6RGpySlNjZ2ZqbkVQd2ZZZzZmRStCUCtFcUNiVVdtbktVWnE0Y0FWc2dFeXpsb0RVd3ZOU2FrK0RTbGdwa1UzS1BKZHpVbC9MMUdPV3FNYTNoTkN5Q0NPcEM4QTRyWjdJVE1GVldONXNwcXUiLCJzIjoib0J1QlhjbzFpQXBMeVlTWGU3QVZjdz09IiwiaSI6IlVzdEtVcnh5MFYxanF1WHcifQ==">MyFiles</a>
         </div>
-        <div class="ra-card" data-group="ra">
-            <p class="ra-item">Agostinelli, F., <b>Doepke, M.</b>, Sorrenti, G. and Zilibotti, F., 2025. A Stairway to Success: How Parenting Shapes Culture and Social Stratification (No. w33963). National Bureau of Economic Research.</p>
-            <div class="ra-links">
-                <a class="pill" href="https://www.nber.org/papers/w33963"><i class="fas fa-file-pdf"></i> Paper</a>
-            </div>
-            <p class="ra-note">Other work-in-progress projects related to family macroeconomics.</p>
-        </div>
-
-        <div class="ra-prof" data-group="ra">
-            <div class="ra-init">EI</div>
-            <div class="ra-name"><a href="https://www.ilzetzki.com/">Ethan Ilzetzki</a></div>
-        </div>
-        <div class="ra-card" data-group="ra">
-            <p class="ra-item"><b>Ilzetzki, E.</b> and Reichardt, H., 2026. GI Jobs: The Macroeconomic Effects of Defense Employment.</p>
-            <div class="ra-links">
-                <a class="pill" href="https://www.dropbox.com/scl/fi/17538jddm60qk6ztxzicx/GI_Jobs.pdf?rlkey=r3pbqu0seexdn8bx6ekvqvgbo&dl=0"><i class="fas fa-file-pdf"></i> Paper</a>
-            </div>
-            <p class="ra-item"><b>Ilzetzki, E.</b>, 2025. Guns and growth: The economic consequences of defense buildups (No. 2). Kiel Report.</p>
-            <div class="ra-links">
-                <a class="pill" href="https://www.econstor.eu/handle/10419/311212"><i class="fas fa-file-pdf"></i> Paper</a>
-            </div>
-            <p class="ra-item"><b>Ilzetzki, E.</b> and Simonelli, S., 2025. Measuring productivity dispersion: Lessons from counting one-hundred million ballots.</p>
-            <div class="ra-links">
-                <a class="pill" href="https://www.ilzetzki.com/_files/ugd/b3763a_7eed56dc646043d0967e7806a1205456.pdf"><i class="fas fa-file-pdf"></i> Paper</a>
-            </div>
-            <p class="ra-note">Other work-in-progress projects related to fiscal policy, productivity, and growth.</p>
-        </div>
-
-        <div class="ra-prof" data-group="ra">
-            <div class="ra-init">AG</div>
-            <div class="ra-name"><a href="https://sites.google.com/view/antonio-guarino">Antonio Guarino</a></div>
-        </div>
-        <div class="ra-card" data-group="ra">
-            <p class="ra-item">Angrisani, M., Cipriani, M., <b>Guarino, A.</b>, Kendall, R. and Ortiz de Zarate Pina, J., 2026. Risk Preferences at the Time of COVID-19: An Experiment with Professional Traders and Students. <em>Journal of Behavioral and Experimental Finance</em>.</p>
-            <div class="ra-links">
-                <a class="pill" href="https://doi.org/10.1016/j.jbef.2026.101185"><i class="fas fa-file-pdf"></i> Paper</a>
-            </div>
-            <p class="ra-item">Cavatorta, E., <b>Guarino, A.</b> and Huck, S., 2024. Social Learning with Partial and Aggregate Information: Experimental Evidence. <em>Games and Economic Behavior</em>.</p>
-            <div class="ra-links">
-                <a class="pill" href="https://www.sciencedirect.com/science/article/pii/S0899825624000733?casa_token=67j0BgvBm5QAAAAA:4whvR2aUIzMyifbqV5scJRB1jMpEmCqle5pPiedrKfAZuRNnW0nTY3lErevTxVMqIkH2X0G_KQ"><i class="fas fa-file-pdf"></i> Paper</a>
-            </div>
-            <p class="ra-item">Angrisani, M., Cipriani, M., <b>Guarino, A.</b>, Kendall, R. and Zarate-Pina, J., 2024. Non-Cognitive Skills at the Time of COVID-19: An Experiment with Professional Traders and Students. <em>The Quarterly Journal of Finance</em>.</p>
-            <div class="ra-links">
-                <a class="pill" href="https://www.worldscientific.com/doi/abs/10.1142/S2010139224400032"><i class="fas fa-file-pdf"></i> Paper</a>
-            </div>
-            <p class="ra-item">Angrisani, M., Cipriani, M. and <b>Guarino, A.</b>, 2022. Strategic Sophistication and Trading Profits: An Experiment with Professional Traders and Students. FRB of New York Staff Report, 1044.</p>
-            <div class="ra-links">
-                <a class="pill" href="https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1044.pdf"><i class="fas fa-file-pdf"></i> Paper</a>
-            </div>
-            <p class="ra-note">Other work-in-progress projects related to strategic sophistication, trading, and experimental economics.</p>
-        </div>
-
-    </div>
-
-    <footer>
-        <span>&copy; 2026 James Symons-Hicks. All Rights Reserved.</span>
-        <a href="https://jstrieb.github.io/link-lock/#eyJ2IjoiMC4wLjEiLCJlIjoiL0FFWXdBWFQ4Q2xDRjRBaXJaWElXSnk3RlRCaEtNcGxJRWY0cncycWp0YmdPQk04M3JXeExWVTZJc3p0cmFMRVMydzRWblNzVHlPNmIyOGV6RGpySlNjZ2ZqbkVQd2ZZZzZmRStCUCtFcUNiVVdtbktVWnE0Y0FWc2dFeXpsb0RVd3ZOU2FrK0RTbGdwa1UzS1BKZHpVbC9MMUdPV3FNYTNoTkN5Q0NPcEM4QTRyWjdJVE1GVldONXNwcXUiLCJzIjoib0J1QlhjbzFpQXBMeVlTWGU3QVZjdz09IiwiaSI6IlVzdEtVcnh5MFYxanF1WHcifQ==">MyFiles</a>
     </footer>
 
     <script>
-        function toggleAbstract(btn) {
-            const abstract = btn.closest('.paper-badges').nextElementSibling;
-            if (abstract && abstract.classList.contains('abstract')) {
-                if (abstract.style.display === 'none') {
-                    abstract.style.display = 'block';
-                    btn.classList.add('open');
-                } else {
-                    abstract.style.display = 'none';
-                    btn.classList.remove('open');
-                }
-            }
-        }
+        document.querySelectorAll('.abstract-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var abstract = document.getElementById(btn.getAttribute('aria-controls'));
+                var open = btn.getAttribute('aria-expanded') === 'true';
+                btn.setAttribute('aria-expanded', String(!open));
+                abstract.hidden = open;
+            });
+        });
 
-        document.querySelectorAll('.filter-btn').forEach(function(btn) {
-            btn.addEventListener('click', function() {
-                document.querySelectorAll('.filter-btn').forEach(function(b) {
-                    b.classList.remove('active');
-                });
-                btn.classList.add('active');
-
+        var filterButtons = document.querySelectorAll('.filter button');
+        filterButtons.forEach(function (btn) {
+            btn.addEventListener('click', function () {
                 var show = btn.getAttribute('data-show');
-                document.querySelectorAll('[data-group]').forEach(function(el) {
-                    if (show === 'all') {
-                        el.style.display = '';
-                    } else if (el.getAttribute('data-group') === show) {
-                        el.style.display = '';
-                    } else {
-                        el.style.display = 'none';
-                    }
+                filterButtons.forEach(function (b) {
+                    b.setAttribute('aria-pressed', String(b === btn));
+                });
+                document.querySelectorAll('[data-group]').forEach(function (el) {
+                    el.hidden = show !== 'all' && el.getAttribute('data-group') !== show;
                 });
             });
         });
     </script>
 </body>
-    
 </html>
