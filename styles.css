@@ -848,91 +848,97 @@ img { max-width: 100%; }
 #sky-moon-dark { fill: #CFE3F3; fill-opacity: 0.14; }
 #sky-moon-lit { fill: #F3EEE2; }
 
-/* ---------- Night: the page goes dark after sunset at the visitor's location ---------- */
+/* ---------- Night sky: the band follows the clock at the visitor's location ---------- */
+
+.night .band { --band-bg: rgb(15, 44, 69); }
+.night #sky-sun { display: none; }
+.night .filter { background: #1A3A5A; }
+
+/* ---------- Dark mode: the page follows the visitor's device setting ---------- */
 
 @media (prefers-reduced-motion: no-preference) {
-    .sky-fade body,
-    .sky-fade .card,
-    .sky-fade .paper,
-    .sky-fade .ra-card,
-    .sky-fade .interests,
-    .sky-fade .chips li,
-    .sky-fade .tag,
-    .sky-fade .pill,
-    .sky-fade .cta,
-    .sky-fade .abstract,
-    .sky-fade .abstract-btn,
-    .sky-fade .site-foot,
-    .sky-fade .hero-shot img {
+    .theme-fade body,
+    .theme-fade .card,
+    .theme-fade .paper,
+    .theme-fade .ra-card,
+    .theme-fade .interests,
+    .theme-fade .chips li,
+    .theme-fade .tag,
+    .theme-fade .pill,
+    .theme-fade .cta,
+    .theme-fade .abstract,
+    .theme-fade .abstract-btn,
+    .theme-fade .site-foot,
+    .theme-fade .hero-shot img {
         transition: background-color 0.8s ease, color 0.8s ease, border-color 0.8s ease;
     }
 }
 
-.night { color-scheme: dark; }
-.night .band { --band-bg: rgb(15, 44, 69); }
-.night #sky-sun { display: none; }
-.night body { background: #142333; color: #E9EEF3; }
-.night main a { color: #9FC6E7; }
-.night main a:hover { color: #FFFFFF; }
+/* :root keeps each rule one class stronger than the light rule it replaces */
+@media (prefers-color-scheme: dark) {
+    :root { color-scheme: dark; }
 
-.night .hero-shot img {
-    border-color: #29435B;
-    background: #29435B;
-    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5);
+    :root body { background: #142333; color: #E9EEF3; }
+    :root main a { color: #9FC6E7; }
+    :root main a:hover { color: #FFFFFF; }
+
+    :root .hero-shot img {
+        border-color: #29435B;
+        background: #29435B;
+        box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5);
+    }
+
+    :root .bio p { color: #C3CED8; }
+    :root .interests { background: #193149; }
+    :root .interests h2 { color: #E9EEF3; }
+    :root .chips li { background: #142333; border-color: #31536E; color: #CFE3F3; }
+
+    :root .section-head h2 { color: #F2F5F8; }
+    :root .section-head h2 em { color: #9FC6E7; }
+    :root .section-head::after { background: #2D455C; }
+    :root .section-note { color: #9DAEBE; }
+
+    :root .card,
+    :root .paper,
+    :root .ra-card { background: #192C3F; border-color: #284259; }
+    :root .tag { background: #213E57; color: #CFE3F3; }
+    :root .card h3,
+    :root .paper h3 { color: #F2F5F8; }
+    :root .authors,
+    :root .paper-meta,
+    :root .fig figcaption,
+    :root .ra-note { color: #9DAEBE; }
+    :root .status,
+    :root .paper-meta em { color: #CFE3F3; }
+    :root .authors a,
+    :root .paper-meta a { text-decoration-color: rgba(159, 198, 231, 0.45); }
+
+    :root .year { color: #9FC6E7; }
+    :root .abstract { background: #193149; color: #C3CED8; }
+    :root .fig-box { border-color: #284259; }
+
+    :root .ra-init { background: #213E57; }
+    :root .ra-item,
+    :root .ra-head + .ra-item,
+    :root .ra-note { border-top-color: #284259; }
+    :root .ra-item p { color: #C3CED8; }
+    :root .ra-item b { color: #F2F5F8; }
+
+    :root .pill { background: transparent; border-color: #345674; color: #9FC6E7; }
+    :root .pill:hover { background: #9FC6E7; border-color: #9FC6E7; color: #0E1924; }
+    :root .pill.press { background: #2A1A13; border-color: #6A3727; color: #F0A68C; }
+    :root .pill.press:hover { background: #F0A68C; border-color: #F0A68C; color: #2A1A13; }
+
+    :root .abstract-btn { background: #193149; border-color: #9FC6E7; color: #9FC6E7; }
+    :root .abstract-btn[aria-expanded="true"] { background: #9FC6E7; color: #0E1924; }
+
+    :root .cta { border-color: #9FC6E7; color: #9FC6E7; }
+    :root .cta:hover,
+    :root .cta.primary { background: #9FC6E7; color: #0E1924; }
+    :root .cta.primary:hover { background: #FFFFFF; border-color: #FFFFFF; color: #0E1924; }
+
+    :root .site-foot { background: #0F2C45; }
 }
-
-.night .filter { background: #1A3A5A; }
-
-.night .bio p { color: #C3CED8; }
-.night .interests { background: #193149; }
-.night .interests h2 { color: #E9EEF3; }
-.night .chips li { background: #142333; border-color: #31536E; color: #CFE3F3; }
-
-.night .section-head h2 { color: #F2F5F8; }
-.night .section-head h2 em { color: #9FC6E7; }
-.night .section-head::after { background: #2D455C; }
-.night .section-note { color: #9DAEBE; }
-
-.night .card,
-.night .paper,
-.night .ra-card { background: #192C3F; border-color: #284259; }
-.night .tag { background: #213E57; color: #CFE3F3; }
-.night .card h3,
-.night .paper h3 { color: #F2F5F8; }
-.night .authors,
-.night .paper-meta,
-.night .fig figcaption,
-.night .ra-note { color: #9DAEBE; }
-.night .status,
-.night .paper-meta em { color: #CFE3F3; }
-.night .authors a,
-.night .paper-meta a { text-decoration-color: rgba(159, 198, 231, 0.45); }
-
-.night .year { color: #9FC6E7; }
-.night .abstract { background: #193149; color: #C3CED8; }
-.night .fig-box { border-color: #284259; }
-
-.night .ra-init { background: #213E57; }
-.night .ra-item,
-.night .ra-head + .ra-item,
-.night .ra-note { border-top-color: #284259; }
-.night .ra-item p { color: #C3CED8; }
-.night .ra-item b { color: #F2F5F8; }
-
-.night .pill { background: transparent; border-color: #345674; color: #9FC6E7; }
-.night .pill:hover { background: #9FC6E7; border-color: #9FC6E7; color: #0E1924; }
-.night .pill.press { background: #2A1A13; border-color: #6A3727; color: #F0A68C; }
-.night .pill.press:hover { background: #F0A68C; border-color: #F0A68C; color: #2A1A13; }
-
-.night .abstract-btn { background: #193149; border-color: #9FC6E7; color: #9FC6E7; }
-.night .abstract-btn[aria-expanded="true"] { background: #9FC6E7; color: #0E1924; }
-
-.night .cta { border-color: #9FC6E7; color: #9FC6E7; }
-.night .cta:hover,
-.night .cta.primary { background: #9FC6E7; color: #0E1924; }
-.night .cta.primary:hover { background: #FFFFFF; border-color: #FFFFFF; color: #0E1924; }
-
-.night .site-foot { background: #0F2C45; }
 
 /* ---------- Smaller screens ---------- */
 

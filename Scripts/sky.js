@@ -3,7 +3,7 @@
 var Sky = (function () {
     var PI = Math.PI, rad = PI / 180, e = rad * 23.4397;
     var DAY = [20, 61, 92], NIGHT = [15, 44, 69];
-    var el = null, fadeTimer = null;
+    var el = null;
 
     // days since J2000.0 (1 Jan 2000, 12:00 UTC)
     function days(date) { return date.valueOf() / 864e5 - 10957.5; }
@@ -147,14 +147,7 @@ var Sky = (function () {
         el.sun.style.display = s.night ? 'none' : '';
         el.moon.style.display = s.night ? '' : 'none';
 
-        // colours fade only while switching between day and night, so hovers stay instant
-        var root = document.documentElement;
-        if (root.classList.contains('night') !== s.night) {
-            root.classList.add('sky-fade');
-            clearTimeout(fadeTimer);
-            fadeTimer = setTimeout(function () { root.classList.remove('sky-fade'); }, 1000);
-        }
-        root.classList.toggle('night', s.night);
+        document.documentElement.classList.toggle('night', s.night);
 
         // a deeper, larger sun near the horizon
         var low = s.night ? 0 : clamp(1 - a / 15);
@@ -179,8 +172,15 @@ var Sky = (function () {
 
 (function () {
     var loc = Sky.here();
-    // set night before the first paint, so the page never flashes light after dark
-    document.documentElement.classList.toggle('night', Sky.state(new Date(), loc.lat, loc.lng).night);
+    var root = document.documentElement, fadeTimer = null;
+    // set night before the first paint, so the band never flashes day blue after dark
+    root.classList.toggle('night', Sky.state(new Date(), loc.lat, loc.lng).night);
+    // page colours fade only while the device switches between light and dark, so hovers stay instant
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () {
+        root.classList.add('theme-fade');
+        clearTimeout(fadeTimer);
+        fadeTimer = setTimeout(function () { root.classList.remove('theme-fade'); }, 1000);
+    });
     document.addEventListener('DOMContentLoaded', function () {
         function tick() { Sky.draw(new Date(), loc.lat, loc.lng); }
         tick();
