@@ -7,6 +7,8 @@
     <meta name="google-site-verification" content="j24JiC5oqbMOPWk50t6ejah42AKL4lpeup7q5rmcHHo" />
     <title>James Symons-Hicks - Economics</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="Scripts/tz-coords.js"></script>
+    <script src="Scripts/sky.js"></script>
 </head>
 <body>
     <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
@@ -22,16 +24,31 @@
 
     <div class="band">
         <div class="band-rings" aria-hidden="true">
+            <div class="band-glow"></div>
+            <svg class="band-stars" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMid slice"><circle class="tw" cx="522" cy="79" r="0.7" opacity="0.35"/><circle cx="1308" cy="53" r="1.6" opacity="0.35"/><circle cx="1447" cy="109" r="0.7" opacity="0.9"/><circle class="tw" cx="671" cy="121" r="1.6" opacity="0.9"/><circle cx="103" cy="270" r="0.9" opacity="0.35"/><circle cx="922" cy="192" r="0.9" opacity="0.35"/><circle class="tw" cx="890" cy="71" r="1.3" opacity="0.5"/><circle cx="864" cy="273" r="1.6" opacity="0.5"/><circle cx="173" cy="273" r="0.9" opacity="0.7"/><circle class="tw" cx="164" cy="338" r="1.6" opacity="0.35"/><circle cx="988" cy="238" r="1.6" opacity="0.9"/><circle cx="1238" cy="224" r="1.3" opacity="0.7"/><circle class="tw" cx="484" cy="375" r="0.9" opacity="0.35"/><circle cx="918" cy="252" r="1.1" opacity="0.9"/><circle cx="465" cy="461" r="0.7" opacity="0.9"/><circle class="tw" cx="271" cy="167" r="1.3" opacity="0.9"/><circle cx="72" cy="317" r="1.6" opacity="0.7"/><circle cx="547" cy="171" r="1.3" opacity="0.9"/><circle class="tw" cx="119" cy="53" r="1.1" opacity="0.9"/><circle cx="1111" cy="40" r="1.1" opacity="0.9"/><circle cx="460" cy="187" r="1.1" opacity="0.35"/><circle class="tw" cx="1496" cy="174" r="1.6" opacity="0.35"/><circle cx="790" cy="110" r="1.1" opacity="0.5"/><circle cx="1177" cy="193" r="1.3" opacity="0.35"/><circle class="tw" cx="273" cy="195" r="1.1" opacity="0.5"/><circle cx="1304" cy="407" r="1.1" opacity="0.9"/><circle cx="1569" cy="324" r="1.3" opacity="0.5"/><circle class="tw" cx="248" cy="91" r="0.9" opacity="0.5"/><circle cx="29" cy="392" r="0.9" opacity="0.7"/><circle cx="455" cy="77" r="1.6" opacity="0.7"/><circle class="tw" cx="974" cy="157" r="0.9" opacity="0.35"/><circle cx="731" cy="411" r="1.6" opacity="0.9"/><circle cx="639" cy="191" r="1.3" opacity="0.9"/><circle class="tw" cx="108" cy="41" r="0.9" opacity="0.9"/><circle cx="266" cy="166" r="0.7" opacity="0.35"/><circle cx="10" cy="80" r="0.7" opacity="0.7"/><circle class="tw" cx="980" cy="42" r="0.9" opacity="0.9"/><circle cx="245" cy="126" r="1.1" opacity="0.7"/><circle cx="759" cy="63" r="1.3" opacity="0.9"/><circle class="tw" cx="769" cy="153" r="0.9" opacity="0.35"/><circle cx="1194" cy="351" r="1.3" opacity="0.5"/><circle cx="826" cy="104" r="1.6" opacity="0.7"/><circle class="tw" cx="242" cy="260" r="0.7" opacity="0.7"/><circle cx="1556" cy="407" r="1.1" opacity="0.7"/><circle cx="1445" cy="174" r="0.9" opacity="0.7"/><circle class="tw" cx="1016" cy="292" r="0.9" opacity="0.5"/></svg>
             <div class="band-rings-row">
                 <div class="band-rings-anchor">
                     <svg width="1200" height="600" viewBox="0 0 1200 600" fill="none">
-                        <circle cx="600" cy="600" r="172" stroke="#4F93C4" stroke-opacity="0.55" stroke-width="1"/>
-                        <circle cx="600" cy="600" r="226" stroke="#9FC6E7" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="2 7" stroke-linecap="round"/>
-                        <circle cx="600" cy="600" r="292" stroke="#4F93C4" stroke-opacity="0.42" stroke-width="1"/>
-                        <circle cx="600" cy="600" r="370" stroke="#4F93C4" stroke-opacity="0.32" stroke-width="1"/>
-                        <circle cx="600" cy="600" r="460" stroke="#4F93C4" stroke-opacity="0.24" stroke-width="1"/>
-                        <circle cx="600" cy="600" r="562" stroke="#4F93C4" stroke-opacity="0.17" stroke-width="1"/>
-                        <circle cx="713" cy="404" r="5" fill="#E07A57"/>
+                        <defs>
+                            <radialGradient id="sky-glow-sun"><stop offset="0" stop-color="#F7A27E" stop-opacity="0.85"/><stop offset="0.32" stop-color="#E07A57" stop-opacity="0.34"/><stop offset="1" stop-color="#E07A57" stop-opacity="0"/></radialGradient>
+                            <radialGradient id="sky-glow-moon"><stop offset="0" stop-color="#EAF3FB" stop-opacity="0.55"/><stop offset="0.35" stop-color="#CFE3F3" stop-opacity="0.18"/><stop offset="1" stop-color="#CFE3F3" stop-opacity="0"/></radialGradient>
+                            <radialGradient id="sky-sun-face" cx="0.38" cy="0.35" r="0.75"><stop offset="0" stop-color="#FCC4A8"/><stop offset="1" stop-color="#E07A57"/></radialGradient>
+                            <radialGradient id="sky-spot-fill"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+                            <mask id="sky-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="600"><circle id="sky-spot" cx="713" cy="404" r="190" fill="url(#sky-spot-fill)"/></mask>
+                        </defs>
+                        <g class="rings">
+                            <circle cx="600" cy="600" r="172" stroke="#4F93C4" stroke-opacity="0.55" stroke-width="1"/>
+                            <circle cx="600" cy="600" r="226" stroke="#9FC6E7" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+                            <circle cx="600" cy="600" r="292" stroke="#4F93C4" stroke-opacity="0.42" stroke-width="1"/>
+                            <circle cx="600" cy="600" r="370" stroke="#4F93C4" stroke-opacity="0.32" stroke-width="1"/>
+                            <circle cx="600" cy="600" r="460" stroke="#4F93C4" stroke-opacity="0.24" stroke-width="1"/>
+                            <circle cx="600" cy="600" r="562" stroke="#4F93C4" stroke-opacity="0.17" stroke-width="1"/>
+                        </g>
+                        <g id="sky-body" transform="translate(713 404)">
+                            <circle id="sky-halo" r="34" fill="url(#sky-glow-sun)"/>
+                            <circle id="sky-sun" r="7" fill="url(#sky-sun-face)"/>
+                            <g id="sky-moon" style="display:none"><circle id="sky-moon-dark" r="7.5"/><path id="sky-moon-lit" d=""/></g>
+                        </g>
                     </svg>
                 </div>
             </div>
