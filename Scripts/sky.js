@@ -2,7 +2,7 @@
 // low-precision formulas (Astronomy Answers / NOAA), good to well under a degree.
 var Sky = (function () {
     var PI = Math.PI, rad = PI / 180, e = rad * 23.4397;
-    var DAY = [20, 61, 92], NIGHT = [11, 33, 52];
+    var DAY = [20, 61, 92], NIGHT = [15, 44, 69];
     var el = null, fadeTimer = null;
 
     // days since J2000.0 (1 Jan 2000, 12:00 UTC)
